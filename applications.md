@@ -173,7 +173,7 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0167 | XingHE-YX | | 1 | 荔枝派 4A 16GB 内存 + 128GB eMMC | Delivered. | 想进行RISC-V 体系结构学习以及嵌入式裸机与 OS 开发 |
 | 0168 | mengzhuo | 1 | | [details](#SN0168) | Received. | 捐赠 |
 | 0169 | Goldbro233 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Duplicate. | see #SN0163 |
-| 0170 | wuandx | | 1 | "CanMV K230 Suite | w/ 13.3 TFT/LCD （如果可以希望配套屏幕）" | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
+| 0170 | wuandx | | 1 | "CanMV K230 Suite w/ 13.3 TFT/LCD （如果可以希望配套屏幕）" | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
 | 0171 | sss-1227 | | 1 | CanMV K230 Suite w/ 13.3 TFT/LCD （如果可以希望配套屏幕） | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
 | 0172 | "10000000022000" | | 1 | CanMV K230 Suite w/13.3 TFT /LCD(如果可以希望配套屏幕） | Delivered. | 学习RISC_V,用于今年8月初电赛使用 |
 | 0173 | Ark-debug3000 | | 1 | CanMV K230 Suite w/ 13.3 TFT/LCD （如果可以希望配套屏幕） | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
@@ -184,7 +184,7 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0178 | wuandx，sss-1227， mbp-1， Ark-debug3000， 10000000022000 | 1 | | 01科技k230 4块，13.3TFT/LCD屏幕 2块 | Received. | 捐赠 |
 | 0179 | "13584452567" | | 1 |  | Waiting. | [details](#SN0179) |
 | 0180 | 01xjh01 | | 1 | 荔枝派4A | Delivered. | 作为一个linux系统进行学习与开发 |
-| 0181 | WangDong0 | | 1 | "LicheePi 4A | 16GB Memory + 128GB eMMC" | Delivered. | 我对高性能的risc-v板子十分感兴趣，想要加以学习并尝试用于一些项目 |
+| 0181 | WangDong0 | | 1 | "LicheePi 4A 16GB Memory + 128GB eMMC" | Delivered. | 我对高性能的risc-v板子十分感兴趣，想要加以学习并尝试用于一些项目 |
 | 0182 | 甜甜 | | 1 | 荔枝派4A，16GB内存+128GB eMMC | Delivered. | 作为一个linux系统进行开发 |
 | 0183 | reigadegr | | 1 | LicheePi 4A 16G memory+128G eMMC | Delivered. | 新手，先学习risc-v课程并应用，安装Ubuntu，部署一些服务供家里日常使用，rustfs nas等 |
 | 0184 | roolrz | | 1 | Milk-V Jupiter2系列。内存大小无要求，均可 | Waiting. | Hypervisor项目https://github.com/roolrz/HypeR RISC-V实机验证 |
