@@ -197,7 +197,7 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0191 | zhaixing-ch | | 1 | LicheePi 4A | Delivered. | [details](#SN0191) |
 | 0192 | LiuLoseG | | 1 | 荔枝派4A 16G+128G | Delivered. | 学习和开发相关的软件 |
 | 0193 | ZombieFly | | 1 | "LicheePi 4A，16GB Memory + 128GB eMMC" | Delivered. | 最近在使用RKNN，但RK的u终究也是ARM，想体验一下RV配合npu在移动手持设备上的使用效果 |
-| 0194 | lishuaibo-hnu | | 1 | [details](#SN0194) | Waiting. | [details](#SN0194) |
+| 0194 | lishuaibo-hnu | | 1 | [details](#SN0194) | Delivered. | [details](#SN0194) |
 | 0195 | WangDong0 | | 1 | "LicheePi 4A | 16GB RAM + 128GB eMMC" | Waiting. | 用于学习与竞赛 |
 | 0196 | candou-bot | | 1 | 荔枝派4a，16+128G | Waiting. | 系统学习linux，并尝试将esp32客户端项目移植进linux，进行兼容测试 |
 
