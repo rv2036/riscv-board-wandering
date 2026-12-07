@@ -197,8 +197,17 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0191 | zhaixing-ch | | 1 | LicheePi 4A | Delivered. | [details](#SN0191) |
 | 0192 | LiuLoseG | | 1 | 荔枝派4A 16G+128G | Delivered. | 学习和开发相关的软件 |
 | 0193 | ZombieFly | | 1 | "LicheePi 4A，16GB Memory + 128GB eMMC" | Delivered. | 最近在使用RKNN，但RK的u终究也是ARM，想体验一下RV配合npu在移动手持设备上的使用效果 |
+| 0194 | lishuaibo-hnu | | 1 | [details](#SN0194) | Waiting. | [details](#SN0194) |
+| 0195 | WangDong0 | | 1 | "LicheePi 4A | 16GB RAM + 128GB eMMC" | Waiting. | 用于学习与竞赛 |
+| 0196 | candou-bot | | 1 | 荔枝派4a，16+128G | Waiting. | 系统学习linux，并尝试将esp32客户端项目移植进linux，进行兼容测试 |
 
 ## Extra Notes
+
+### SN0194
+
+希望认领荔枝派 4A（LicheePi 4A）。16GB RAM + 128GB eMMC 或 8GB RAM + 32GB eMMC 均可，具体配置和配件可按实际库存协调。
+
+希望用于学习 RISC-V Linux，以及个人产品原型开发和软件测试。目前有 Linux 开发板使用经验，做过 RK3566／RK3588 上的目标检测部署、设备监控、相机接入及测试工具开发。计划先完成系统安装和开发环境搭建，再尝试移植设备监控、数据采集等小工具，记录依赖安装、功能兼容性和运行稳定性；如遇到可复现的问题，会整理环境信息和复现步骤反馈社区。
 
 ### SN0191
 
