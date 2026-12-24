@@ -207,3 +207,4 @@ Tranlated in Chinese:
 | lishuaibo | lishuaibo-hnu | -1250 | RISC-V Linux 学习、应用开发与兼容性测试 |
 | candou-bot | candou-bot | -1250 | RISC-V Linux学习与语音交互实现 |
 | NanamiKite | NanamiKite | 0 | RISC-V enthusiast |
+| wenliluotao | 罗涛 | 0 | student |
