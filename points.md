@@ -208,3 +208,4 @@ Tranlated in Chinese:
 | candou-bot | candou-bot | -1250 | RISC-V Linux学习与语音交互实现 |
 | NanamiKite | NanamiKite | 0 | RISC-V enthusiast |
 | wenliluotao | 罗涛 | 0 | student |
+| ll12136 | ll12136 | 0 |  |
