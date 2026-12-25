@@ -200,8 +200,27 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0194 | lishuaibo-hnu | | 1 | [details](#SN0194) | Delivered. | [details](#SN0194) |
 | 0195 | WangDong0 | | 1 | "LicheePi 4A | 16GB RAM + 128GB eMMC" | Duplicate.  0181 | 用于学习与竞赛 |
 | 0196 | candou-bot | | 1 | 荔枝派4a，16+128G | Delivered. | 系统学习linux，并尝试将esp32客户端项目移植进linux，进行兼容测试 |
+| 0197 | HNO3Miracle | 1 | | 荔枝派 3A | Waiting. | 捐赠 | |
+| 0198 | NanamiKite | | 1 | CanMV K230 | Waiting. | linux内核设备适配 | |
+| 0199 | 罗涛 | | 1 | 荔枝派4a 128G | Waiting. | [details](#SN0199) | |
+| 0200 | ll12136 | | 1 | CanMV K230  | Waiting. | [details](#SN0200) | |
+| 0201 | 未填写 | | 1 | 荔枝派4A（Sipeed LicheePi 4A），16GB RAM＋128GB eMMC | Waiting. | [details](#SN0201) | |
 
 ## Extra Notes
+
+### SN0201
+
+> 希望认领一块荔枝派4A（Sipeed LicheePi 4A），16GB RAM＋128GB eMMC版本。如有闲置的配套电源和散热器，希望一并认领，谢谢！
+> 本人是电气工程及其自动化专业本科生，希望学习RISC-V Linux环境下的软件开发与部署，将开发板接入个人异构计算集群，开展跨架构计算、控制算法运行及性能对比实验，探索RISC-V在低成本计算平台中的应用。
+
+### SN0200
+
+> 希望认领 CanMV K230 一块，用于静态图像的端侧推理，不需要外接显示器。有配套摄像头或可启动存储卡则愿意一起测试，无配件也可先用已有图片验证。仅接受免押、无须购买或垫付、无运费的方案，若需要自费请不要寄出
+> 我是电子信息工程本科生，做过 PyTorch 图像检测与 STM32 串口开发。希望用 CanMV K230 做一个独立的端侧小目标检测对照实验。首先用公开许可的样例模型和自制静态场景验证板端推理，再比较整图缩放与分块推理对远处小目标漏检、误检和处理时间的影响；把图像预处理、推理和后处理分开计时。计划公开新写的测试脚本、配置、硬件连接说明和结果，包括不适合分块的反例。无需额外显示器，不依赖未公开论文代码或数据。
+
+### SN0199
+
+> 针对risc-v架构的学习与开发，做轻量化端侧推理加速
 
 ### SN0194
 
