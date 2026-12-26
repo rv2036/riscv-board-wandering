@@ -173,7 +173,7 @@ Tranlated in Chinese:
 | JYbrucEupup | JYbrucEupup | -227 | |
 | 铭 | zjm54321 | -1100 | student |
 | 廖 | if-zero-123 | -1100 | student |
-| HNO3 | HNO3Miracle | -1100 | PLCT intern & student|
+| HNO3 | HNO3Miracle | 0 | PLCT intern & student|
 | yuan dong | ibvqeibob | -1250 | PLCT intern & student|
 | Leo Jia | yuanzui_cf | -1250 | Student & RISC-V enthusiast |
 | upsetgrass | upsetgrass | -1250 | student & RISC-V Contributors |

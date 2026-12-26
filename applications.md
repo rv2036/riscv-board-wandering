@@ -200,7 +200,7 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0194 | lishuaibo-hnu | | 1 | [details](#SN0194) | Delivered. | [details](#SN0194) |
 | 0195 | WangDong0 | | 1 | "LicheePi 4A | 16GB RAM + 128GB eMMC" | Duplicate.  0181 | 用于学习与竞赛 |
 | 0196 | candou-bot | | 1 | 荔枝派4a，16+128G | Delivered. | 系统学习linux，并尝试将esp32客户端项目移植进linux，进行兼容测试 |
-| 0197 | HNO3Miracle | 1 | | 荔枝派 3A | Waiting. | 捐赠 | |
+| 0197 | HNO3Miracle | 1 | | 荔枝派 3A | Received. | 捐赠 | |
 | 0198 | NanamiKite | | 1 | CanMV K230 | Waiting. | linux内核设备适配 | |
 | 0199 | 罗涛 | | 1 | 荔枝派4a 128G | Waiting. | [details](#SN0199) | |
 | 0200 | ll12136 | | 1 | CanMV K230  | Waiting. | [details](#SN0200) | |
