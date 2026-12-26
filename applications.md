@@ -204,7 +204,7 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0198 | NanamiKite | | 1 | CanMV K230 | Waiting. | linux内核设备适配 | |
 | 0199 | 罗涛 | | 1 | 荔枝派4a 128G | Waiting. | [details](#SN0199) | |
 | 0200 | ll12136 | | 1 | CanMV K230  | Waiting. | [details](#SN0200) | |
-| 0201 | 未填写 | | 1 | 荔枝派4A（Sipeed LicheePi 4A），16GB RAM＋128GB eMMC | Waiting. | [details](#SN0201) | |
+| 0201 | Trylaney | | 1 | 荔枝派4A（Sipeed LicheePi 4A），16GB RAM＋128GB eMMC | Waiting. | [details](#SN0201) | |
 
 ## Extra Notes
 
