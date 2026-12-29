@@ -210,3 +210,4 @@ Tranlated in Chinese:
 | Trylaney | Trylaney | 0 | Student & RISC-V enthusiast |
 | wenliluotao | 罗涛 | 0 | student |
 | ll12136 | ll12136 | 0 |  |
+| Junye | JunyeYU | 0 | 甲辰计划实习生，申请K230 |
